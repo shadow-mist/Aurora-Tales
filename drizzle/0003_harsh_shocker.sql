@@ -1,0 +1,1 @@
+ALTER TABLE "stories_table" ADD COLUMN "coverUrl" text;
